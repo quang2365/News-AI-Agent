@@ -1,0 +1,315 @@
+SHIPPING POLICY
+Fictional Company: Meridian Trade & Logistics Co., Ltd.
+Document Code: LOG-POL-001
+Version: 1.0
+Effective Date: 01 October 2026
+Status: Fictional / Training Use Only
+
+TABLE OF CONTENTS
+1. Purpose
+2. Scope
+3. Shipping Responsibilities
+4. Shipment Planning
+5. Carrier Selection
+6. Domestic Shipments
+7. International Shipments
+8. Export Documentation
+9. Packaging and Labeling
+10. Freight Charges
+11. Delivery Commitments
+12. Shipment Tracking
+13. Delays and Exceptions
+14. Damaged or Lost Shipments
+15. Returns
+16. Customs and Compliance
+17. Claims
+18. Performance Management
+19. Customer Communication
+20. Appendices
+
+1. PURPOSE
+This Shipping Policy establishes a consistent framework for preparing, booking, documenting, monitoring, and closing shipments.
+
+The policy aims to provide reliable service while controlling transportation cost, reducing damage, maintaining traceability, and meeting legal and customer requirements.
+
+2. SCOPE
+The policy applies to domestic and international shipments arranged by Meridian Trade & Logistics Co., Ltd., including parcel, pallet, road freight, air freight, sea freight, and other approved transportation methods.
+
+Specific customer contracts may impose additional requirements.
+
+3. SHIPPING RESPONSIBILITIES
+The Shipping Coordinator prepares shipment information and communicates with carriers.
+
+The Warehouse Team prepares goods and verifies package quantities.
+
+The Documentation Team prepares required shipping and customs documents.
+
+Finance verifies approved freight charges and payment documentation.
+
+Customer Service communicates shipment status and exceptions to customers.
+
+4. SHIPMENT PLANNING
+Before booking transportation, staff should verify:
+- Customer name
+- Delivery address
+- Contact person
+- Product description
+- SKU
+- Quantity
+- Package count
+- Weight
+- Dimensions
+- Required delivery date
+- Special handling requirements
+- Incoterms where applicable
+- Customs requirements where applicable
+
+Incomplete information should be clarified before booking whenever practical.
+
+5. CARRIER SELECTION
+Carrier selection should consider service capability, transit time, cost, reliability, coverage, claims handling, tracking capability, and shipment requirements.
+
+For high-value shipments, additional security measures or insurance may be considered.
+
+Carrier performance should be reviewed periodically.
+
+6. DOMESTIC SHIPMENTS
+Domestic shipments require a valid delivery address and contact information.
+
+The warehouse prepares the goods according to the approved order.
+
+The shipping team verifies the number of packages and shipping labels before handover.
+
+Proof of delivery should be retained when provided by the carrier.
+
+7. INTERNATIONAL SHIPMENTS
+International shipments may require commercial invoices, packing lists, certificates, permits, transport documents, and customs declarations depending on the goods and destination.
+
+The exporter is responsible for providing accurate information required by the applicable shipping arrangement.
+
+Commodity descriptions should be specific enough for customs processing. Unsupported or intentionally misleading descriptions are prohibited.
+
+8. EXPORT DOCUMENTATION
+Typical documents may include:
+- Commercial Invoice
+- Packing List
+- Bill of Lading
+- Air Waybill
+- Certificate of Origin
+- Export Declaration
+- Product Certificates
+- Insurance Certificate
+
+The required documents depend on the shipment, destination, product, and applicable regulations.
+
+Document data should be checked for consistency, including product description, quantity, value, currency, consignee, origin, and package count.
+
+9. PACKAGING AND LABELING
+Packaging must protect goods from expected handling and transportation conditions.
+
+Labels should be legible and securely attached.
+
+Where relevant, labels may include:
+- Consignee
+- Shipment number
+- Package number
+- Gross weight
+- Handling symbols
+- Destination
+- Special instructions
+
+Dangerous or regulated goods require appropriate procedures and documentation.
+
+10. FREIGHT CHARGES
+Transportation charges should be reviewed against approved quotations, contracts, or rate cards.
+
+Additional charges may arise from fuel surcharges, remote-area fees, storage, customs inspection, address correction, re-delivery, dimensional weight, or other carrier services.
+
+Unexpected charges should be investigated before payment approval when practical.
+
+11. DELIVERY COMMITMENTS
+Estimated transit times are not necessarily guaranteed delivery dates.
+
+Customer commitments should consider carrier schedules, customs processing, weekends, holidays, weather, and operational constraints.
+
+If a guaranteed service is purchased, the relevant service terms should be reviewed.
+
+12. SHIPMENT TRACKING
+Shipment numbers should be recorded in the appropriate system.
+
+Tracking should normally be reviewed for high-value, urgent, international, or exception-prone shipments.
+
+A shipment may be considered closed after delivery confirmation and completion of required documentation.
+
+13. DELAYS AND EXCEPTIONS
+Examples of exceptions include:
+- Carrier delay
+- Customs hold
+- Incorrect address
+- Missing documentation
+- Damaged package
+- Lost package
+- Failed delivery
+- Customer refusal
+- Weather disruption
+
+The shipping coordinator should identify the issue, contact the relevant party, record the action taken, and communicate material updates.
+
+14. DAMAGED OR LOST SHIPMENTS
+If damage is discovered, photographs and supporting evidence should be collected where possible.
+
+The shipment record should include package condition, delivery status, date, and relevant carrier information.
+
+For lost shipments, the company should follow the carrier's tracing and claim procedure.
+
+Employees must not make unsupported statements about liability before the relevant facts and contractual terms are reviewed.
+
+15. RETURNS
+Customer returns require an approved return instruction or equivalent authorization.
+
+The return record should include shipment reference, product, quantity, reason, and condition.
+
+Returned goods should be routed to the appropriate warehouse or inspection process.
+
+16. CUSTOMS AND COMPLIANCE
+International shipments must comply with applicable customs, trade, sanctions, product, and transport requirements.
+
+Classification, declared value, country of origin, and product descriptions must be accurate to the best of the company's knowledge.
+
+Employees must escalate uncertain compliance questions rather than guessing.
+
+17. CLAIMS
+A shipping claim should include relevant documentation such as:
+- Shipment number
+- Invoice
+- Packing list
+- Delivery evidence
+- Photographs
+- Damage description
+- Product value
+- Carrier correspondence
+
+Claims should be submitted within the applicable carrier or insurance deadline.
+
+18. PERFORMANCE MANAGEMENT
+Shipping performance may be measured using:
+- On-time delivery rate
+- Transit-time variance
+- Freight cost per shipment
+- Damage rate
+- Loss rate
+- Claim recovery
+- Tracking compliance
+- Documentation error rate
+
+Performance should be reviewed by carrier, route, service level, and shipment type where sufficient data exists.
+
+19. CUSTOMER COMMUNICATION
+Customer communication should be accurate, timely, and professional.
+
+When a delay occurs, the message should explain the known status, impact, action being taken, and next expected update.
+
+Employees should avoid promising an exact recovery time unless the carrier or responsible team has confirmed it.
+
+20. APPENDICES
+
+SHIPMENT BOOKING CHECKLIST
+[ ] Customer verified
+[ ] Delivery address verified
+[ ] Contact information verified
+[ ] SKU and quantity verified
+[ ] Package count verified
+[ ] Weight verified
+[ ] Dimensions verified
+[ ] Service level selected
+[ ] Carrier quotation checked
+[ ] Special handling reviewed
+[ ] Required documents identified
+
+INTERNATIONAL DOCUMENT CHECKLIST
+[ ] Commercial invoice
+[ ] Packing list
+[ ] Transport document
+[ ] Origin information
+[ ] Customs classification
+[ ] Required certificates
+[ ] Export declaration where applicable
+[ ] Consignee information
+[ ] Declared value and currency
+[ ] Document consistency check
+
+DELIVERY EXCEPTION CHECKLIST
+[ ] Tracking reviewed
+[ ] Exception identified
+[ ] Carrier contacted
+[ ] Customer informed where necessary
+[ ] Evidence collected
+[ ] Corrective action recorded
+[ ] Claim deadline checked
+[ ] Case closed after resolution
+
+END OF DOCUMENT
+
+
+SHIPMENT BOOKING WORKFLOW
+Step 1: Receive an approved shipment request.
+Step 2: Validate destination and consignee information.
+Step 3: Validate product, quantity, weight, dimensions, and special requirements.
+Step 4: Select an approved carrier and service.
+Step 5: Obtain quotation or confirm contracted rate.
+Step 6: Book transportation.
+Step 7: Record tracking and booking details.
+Step 8: Send instructions to the warehouse.
+Step 9: Monitor status until delivery.
+
+FREIGHT RATE REVIEW
+When comparing rates, employees should consider total landed transportation cost rather than only the headline freight charge.
+Factors may include fuel surcharge, handling fees, pickup fees, destination charges, remote-area fees, storage, customs brokerage, insurance, and re-delivery.
+Rate comparisons should use equivalent service assumptions.
+
+INTERNATIONAL SHIPMENT DATA QUALITY
+The shipping team should compare commercial invoice and packing list data before submission.
+Common errors include inconsistent package counts, incorrect gross weight, inconsistent product descriptions, incorrect consignee names, and mismatched values.
+Any uncertainty about classification or regulatory requirements should be escalated to the responsible compliance or customs specialist.
+
+CUSTOMER DELAY COMMUNICATION TEMPLATE
+A delay notice should contain:
+- Shipment reference
+- Current location or known status
+- Reason for delay if confirmed
+- Customer impact
+- Action being taken
+- Next update time or condition
+Avoid assigning blame without verified information.
+
+CARRIER SCORECARD
+Suggested measures include on-time pickup, on-time delivery, damage ratio, loss ratio, claim response time, tracking quality, invoice accuracy, and customer complaint frequency.
+Metrics should be interpreted with route, service type, seasonality, and shipment profile in mind.
+
+CLAIM FILE CHECKLIST
+[ ] Shipment reference
+[ ] Carrier booking
+[ ] Commercial invoice
+[ ] Packing list
+[ ] Proof of pickup
+[ ] Proof of delivery
+[ ] Photos
+[ ] Damage report
+[ ] Customer statement where applicable
+[ ] Claim submission confirmation
+[ ] Resolution record
+
+RETURN SHIPMENT WORKFLOW
+Obtain authorization, create a return reference, communicate packing instructions, book transportation, track the return, receive goods, inspect condition, update inventory status, and close the case.
+Returned products should not automatically be placed back into sellable stock.
+
+TRANSPORTATION RISK REVIEW
+Before approving a shipment, consider product value, fragility, destination, weather exposure, transit duration, handling complexity, and carrier history.
+Higher-risk shipments may require stronger packaging, additional tracking, insurance, restricted access, or a different transportation mode.
+
+MONTHLY SHIPPING REVIEW
+Review freight spend, service performance, claims, recurring delays, documentation errors, customer complaints, and carrier invoices.
+Identify the top recurring problems and assign owners and deadlines for corrective actions.
+The objective is not simply to reduce cost but to balance cost, reliability, compliance, and customer requirements.
+
+END OF DOCUMENT

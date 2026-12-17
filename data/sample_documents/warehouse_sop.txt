@@ -1,0 +1,316 @@
+WAREHOUSE STANDARD OPERATING PROCEDURE (SOP)
+Fictional Company: Meridian Trade & Logistics Co., Ltd.
+Document Code: WH-SOP-001
+Version: 1.0
+Effective Date: 01 October 2026
+Status: Fictional / Training Use Only
+
+TABLE OF CONTENTS
+1. Purpose and Scope
+2. Warehouse Roles
+3. Site Zoning
+4. Receiving Procedure
+5. Inspection and Quality Control
+6. Put-Away Procedure
+7. Inventory Identification
+8. Storage Standards
+9. Picking Procedure
+10. Packing Procedure
+11. Dispatch and Loading
+12. Returns and Damaged Goods
+13. Inventory Counting
+14. Safety and Emergency Response
+15. Equipment Management
+16. Documentation and Records
+17. KPI and Continuous Improvement
+18. Appendices and Checklists
+
+1. PURPOSE AND SCOPE
+This SOP defines the standard method for receiving, storing, handling, picking, packing, counting, and dispatching goods at the fictional Meridian warehouse.
+
+The objective is to maintain inventory accuracy, product integrity, worker safety, traceability, and reliable order fulfillment.
+
+This SOP applies to warehouse operators, supervisors, inventory controllers, quality personnel, logistics coordinators, and authorized visitors.
+
+2. WAREHOUSE ROLES
+The Warehouse Manager is accountable for overall warehouse performance, safety, staffing, capacity, and compliance.
+
+The Receiving Team checks inbound quantities and visible condition.
+
+The Inventory Controller maintains stock records, investigates discrepancies, and coordinates cycle counts.
+
+Pickers collect products according to authorized orders.
+
+Packers verify items, quantities, packaging, labels, and shipping documents.
+
+The Dispatch Team stages completed shipments and coordinates loading.
+
+3. SITE ZONING
+The warehouse should be divided into clearly marked zones:
+- Receiving Area
+- Inspection Area
+- Quarantine Area
+- Reserve Storage
+- Picking Area
+- Packing Area
+- Finished Shipment Area
+- Returns Area
+- Waste Area
+- Equipment Charging Area
+
+Goods must not be stored in emergency exits, fire lanes, pedestrian routes, or unauthorized spaces.
+
+4. RECEIVING PROCEDURE
+Before unloading, the receiving operator verifies the expected delivery against the purchase order, delivery note, or inbound booking.
+
+Step 1: Confirm vehicle and supplier information.
+Step 2: Check seal condition where applicable.
+Step 3: Record arrival time.
+Step 4: Inspect packaging for visible damage.
+Step 5: Unload using approved equipment.
+Step 6: Count cartons or units.
+Step 7: Compare received quantity with documents.
+Step 8: Record discrepancies.
+Step 9: Move goods to inspection or receiving staging.
+
+No goods should be released to available inventory until required receiving checks are complete.
+
+5. INSPECTION AND QUALITY CONTROL
+Inspection may include quantity verification, SKU verification, dimensions, color, packaging condition, labeling, and visible defects.
+
+If goods appear damaged, incorrect, or suspicious, move them to the quarantine area.
+
+Quarantined goods must have a visible status label such as HOLD, DAMAGED, WRONG ITEM, or QUALITY REVIEW.
+
+Only an authorized person may release quarantined inventory.
+
+6. PUT-AWAY PROCEDURE
+After receiving approval, goods are assigned to an appropriate storage location.
+
+The operator verifies SKU, quantity, unit of measure, and location before movement.
+
+Heavy goods should be stored at safe lower levels where appropriate. Fragile goods require suitable protection.
+
+Location labels must remain visible. Products must not obstruct sprinkler systems, ventilation, electrical panels, or emergency equipment.
+
+7. INVENTORY IDENTIFICATION
+Every stock item should have a unique SKU or equivalent identifier.
+
+Labels may include:
+SKU
+Description
+Batch or lot number
+Quantity
+Receiving date
+Supplier
+Special handling requirement
+
+Barcode scanning should be used where available to reduce manual entry errors.
+
+8. STORAGE STANDARDS
+Storage conditions depend on product characteristics. Sensitive materials may require temperature, humidity, light, or contamination controls.
+
+Products should be stored according to approved stacking limits.
+
+First-In, First-Out (FIFO) should be used where age affects usability. First-Expired, First-Out (FEFO) should be used when expiry dates are critical.
+
+Warehouse aisles must remain accessible.
+
+9. PICKING PROCEDURE
+Pick lists are generated from authorized customer or internal orders.
+
+Before picking, the operator confirms order number, SKU, description, quantity, and required location.
+
+The picker scans or verifies the location and item. If the physical item differs from the system record, the picker stops and reports the discrepancy rather than substituting an item without authorization.
+
+Completed picks are moved to the packing area.
+
+10. PACKING PROCEDURE
+Packers verify the order before closing the package.
+
+The package should contain the correct SKU, quantity, documents, and required protective material.
+
+Packaging should be appropriate to product size, weight, fragility, and transportation conditions.
+
+Shipping labels must be readable and attached securely.
+
+11. DISPATCH AND LOADING
+Completed shipments are staged by route, carrier, or dispatch time.
+
+Before loading, staff verify:
+- Shipment number
+- Customer
+- Carton count
+- Weight where required
+- Carrier
+- Vehicle
+- Loading sequence
+- Required documents
+
+The loading operator should secure cargo appropriately to reduce movement and damage.
+
+12. RETURNS AND DAMAGED GOODS
+Returned goods must be received separately from normal stock when practical.
+
+The operator records return reason and condition.
+
+Possible classifications:
+A. Resalable
+B. Requires inspection
+C. Damaged
+D. Supplier return
+E. Disposal pending
+
+Inventory status must be updated only after authorized inspection.
+
+13. INVENTORY COUNTING
+Cycle counting is performed according to risk and inventory value.
+
+High-value or high-variance items may be counted more frequently.
+
+A count should compare physical quantity with system quantity.
+
+When a discrepancy occurs, investigate possible causes such as receiving errors, picking errors, wrong locations, unrecorded movements, unit-of-measure errors, or damage.
+
+Adjustments require appropriate authorization and supporting documentation.
+
+14. SAFETY AND EMERGENCY RESPONSE
+Pedestrians must use designated walkways. Powered equipment must be operated only by trained and authorized personnel.
+
+Employees must wear required personal protective equipment.
+
+In an emergency:
+1. Stop work if safe to do so.
+2. Alert nearby personnel.
+3. Follow the emergency alarm procedure.
+4. Evacuate using the designated route.
+5. Report to the assembly point.
+6. Do not re-enter until authorized.
+
+Accidents and near misses must be documented.
+
+15. EQUIPMENT MANAGEMENT
+Forklifts, pallet jacks, scanners, scales, printers, and other equipment must be maintained in usable condition.
+
+Pre-use checks should identify visible damage, battery issues, brake problems, unusual sounds, and other hazards.
+
+Defective equipment must be tagged out and reported.
+
+16. DOCUMENTATION AND RECORDS
+Required records may include receiving reports, inspection forms, stock transfer records, pick lists, packing records, dispatch documents, damage reports, and cycle count sheets.
+
+Records must be legible, traceable, and retained according to company requirements.
+
+Manual corrections should remain auditable and must not obscure the original information.
+
+17. KPI AND CONTINUOUS IMPROVEMENT
+Warehouse performance may be measured using:
+- Inventory accuracy
+- Picking accuracy
+- Order fulfillment time
+- Receiving turnaround time
+- Damage rate
+- On-time dispatch rate
+- Space utilization
+- Cycle count variance
+
+When a KPI deteriorates, the supervisor should identify the root cause and define corrective actions.
+
+18. APPENDICES AND CHECKLISTS
+
+RECEIVING CHECKLIST
+[ ] Delivery appointment confirmed
+[ ] Vehicle identified
+[ ] Seal checked where applicable
+[ ] Quantity counted
+[ ] Packaging inspected
+[ ] SKU verified
+[ ] Discrepancies recorded
+[ ] Goods assigned status
+[ ] Documents filed
+
+PICKING CHECKLIST
+[ ] Correct order
+[ ] Correct location
+[ ] Correct SKU
+[ ] Correct quantity
+[ ] Condition checked
+[ ] Scan completed
+[ ] Order moved to packing
+
+DISPATCH CHECKLIST
+[ ] Customer verified
+[ ] Carton count verified
+[ ] Labels attached
+[ ] Documents prepared
+[ ] Carrier confirmed
+[ ] Vehicle checked
+[ ] Loading completed
+[ ] Dispatch recorded
+
+END OF DOCUMENT
+
+
+WORK INSTRUCTION — RECEIVING DISCREPANCIES
+If received quantity is higher than expected, segregate the excess and record the difference. Do not automatically add excess stock to available inventory.
+If quantity is lower, record the shortage and notify the responsible purchasing or logistics contact.
+If the SKU is incorrect, move the material to the designated hold area and prevent picking until the discrepancy is resolved.
+
+WORK INSTRUCTION — LOCATION CONTROL
+Every active storage location should have a unique identifier. A location change must be recorded before or immediately after the physical movement according to system capability.
+Do not place mixed SKUs in a location unless the warehouse system explicitly supports the arrangement and clear physical separation is maintained.
+Temporary locations should have visible temporary status labels.
+
+WORK INSTRUCTION — CYCLE COUNT INVESTIGATION
+When a count differs from the system, recount the item and verify nearby locations.
+Review recent receipts, picks, transfers, returns, and adjustments.
+Check whether units of measure were confused, such as cartons versus pieces.
+Document the root cause where identified and obtain approval for any required inventory adjustment.
+
+WORK INSTRUCTION — HIGH-VALUE GOODS
+High-value goods should be stored in controlled locations when practical.
+Access should be limited to authorized personnel.
+Transfers should be documented with quantity and responsible employee.
+Any unexplained shortage should be escalated immediately.
+
+WORK INSTRUCTION — PACKING QUALITY
+The packer verifies product, quantity, packaging, and label before sealing.
+For fragile goods, use suitable cushioning and prevent excessive empty space.
+For moisture-sensitive products, use approved protective materials.
+If packaging is damaged or insufficient, stop the shipment and request replacement materials.
+
+WORK INSTRUCTION — LOADING
+Before loading, compare the staged shipment against the loading list.
+Place heavier packages in a safe position and avoid crushing fragile goods.
+Use straps, blocking, or other approved securing methods where necessary.
+After loading, verify that the shipment documentation matches the actual cargo.
+
+SAFETY OBSERVATION FORM
+Date: __________
+Area: __________
+Observed condition: ______________________________
+Potential risk: __________________________________
+Immediate action: _________________________________
+Follow-up owner: _________________________________
+Target date: _____________________________________
+Closure evidence: _________________________________
+
+DAILY WAREHOUSE SUPERVISOR CHECK
+[ ] Aisles clear
+[ ] Emergency exits clear
+[ ] Fire equipment accessible
+[ ] Equipment condition checked
+[ ] Receiving backlog reviewed
+[ ] Picking backlog reviewed
+[ ] Damaged goods segregated
+[ ] Inventory discrepancies reviewed
+[ ] Dispatch schedule reviewed
+[ ] Staffing plan confirmed
+
+CONTINUOUS IMPROVEMENT EXAMPLE
+Problem: picking errors increase during peak hours.
+Possible causes: unclear locations, poor replenishment timing, rushed scanning, or similar product descriptions.
+Corrective actions may include slotting changes, barcode verification, replenishment triggers, visual labels, and targeted training.
+Results should be measured after implementation rather than assuming the corrective action worked.
+
+END OF DOCUMENT
